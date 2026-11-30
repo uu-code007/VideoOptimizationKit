@@ -1,0 +1,8 @@
+{
+  "version": 1,
+  "operations": [
+    { "type": "stabilize" },
+    { "type": "interpolate" }
+  ],
+  "keepAudio": true
+}

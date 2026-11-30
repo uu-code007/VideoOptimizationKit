@@ -1,0 +1,9 @@
+{
+  "version": 1,
+  "operations": [
+    { "type": "stabilize" },
+    { "type": "denoise" },
+    { "type": "color" }
+  ],
+  "keepAudio": true
+}

@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Video Optimization Editing Recipe v1",
+  "description": "Operations are an ordered subset of deflicker, stabilize, denoise, color, interpolate, superres, sharpen. The runtime also validates order.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["version", "operations"],
+  "properties": {
+    "version": { "type": "integer", "const": 1 },
+    "keepAudio": { "type": "boolean", "default": true },
+    "operations": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 7,
+      "uniqueItems": true,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["type"],
+        "properties": {
+          "type": {
+            "enum": ["deflicker", "stabilize", "denoise", "color", "interpolate", "superres", "sharpen"]
+          }
+        }
+      }
+    }
+  }
+}

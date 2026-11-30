@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "operations": [
+    { "type": "deflicker" },
+    { "type": "stabilize" },
+    { "type": "denoise" },
+    { "type": "color" },
+    { "type": "interpolate" },
+    { "type": "superres" },
+    { "type": "sharpen" }
+  ],
+  "keepAudio": true
+}
